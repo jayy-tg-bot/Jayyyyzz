@@ -661,8 +661,8 @@ def get_random_lines(filename, num_lines):
         
 
         # === CONFIGURATION ===
-TOKEN = "8546032401:AAGWdXh_qYfN1JqKyQ-FhaXbJ4gzJt7AExQ"  # Palitan ng iyong bot token
-ADMIN_ID = 7512207391   # Palitan ng iyong Telegram ID
+TOKEN = "Your Bot Token"  # Palitan ng iyong bot token
+ADMIN_ID = your tg id   # Palitan ng iyong Telegram ID
 DATABASE_FILES ={
   "100082": "100082.txt",
   "8BALLPOOL": "8BALL.txt",
