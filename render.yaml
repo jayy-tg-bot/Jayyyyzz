@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: jayyy-telegram-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python Jayy.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+    plan: free
